@@ -274,7 +274,12 @@ export type MatKind =
   | "oil"
   | "dirt"
   | "water"
-  | "plastic";
+  | "plastic"
+  | "red"
+  | "green"
+  | "wood"
+  | "earth"
+  | "asphalt";
 
 const COLORS: Record<MatKind, string> = {
   steel: "#d5d9df",
@@ -294,6 +299,11 @@ const COLORS: Record<MatKind, string> = {
   dirt: "#b58b5a",
   water: "#a9d6ee",
   plastic: "#5d6673",
+  red: "#e8523f",
+  green: "#4fc08a",
+  wood: "#7b5233",
+  earth: "#7d8a63",
+  asphalt: "#5b626d",
 };
 
 const cache = new Map<string, THREE.Material>();

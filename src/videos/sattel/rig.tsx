@@ -35,7 +35,7 @@ const saddleGeo = () => {
 
 export type BikeHL = { seatpost: number; saddle: number; bar: number; crank: number };
 
-export const Bike: React.FC<{ look: Look; H: number; sx: number; alpha: number; hlx: BikeHL }> = ({ look, H, sx, alpha, hlx }) => {
+export const Bike: React.FC<{ look: Look; H: number; sx: number; alpha: number; hlx: BikeHL; hideDrive?: boolean }> = ({ look, H, sx, alpha, hlx, hideDrive }) => {
   const st = saddleTop(BIKE.seatTubeLen);
   const sTop = saddleTop(H, sx);
   const sync = useMemo(() => driveSync([0, 0], 50, BIKE.rear, 16), []);
@@ -122,6 +122,8 @@ export const Bike: React.FC<{ look: Look; H: number; sx: number; alpha: number; 
         <Wheel look={look} rotation={wheelRot} />
       </group>
       {/* drivetrain: chain stays seated on both sprockets */}
+      {!hideDrive && (
+        <>
       <group position={[0, 0, 4.6]}>
         <Chainring teeth={50} look={look} rotation={ring} kind="darkSteel" />
         <Chain path={sync.path} offset={ring * sync.R1 + sync.phase1} look={look} plate="steel" roller="darkSteel" />
@@ -129,6 +131,8 @@ export const Bike: React.FC<{ look: Look; H: number; sx: number; alpha: number; 
       <group position={[BIKE.rear[0], BIKE.rear[1], 4.6]}>
         <Cassette look={look} position={[0, 0, -0.53]} rotation={sync.rear0 + ring * sync.ratio - 4 * 0.37} cogs={[11, 12, 13, 14, 16, 18, 20, 22, 25, 28, 32, 36]} />
       </group>
+        </>
+      )}
       {/* cranks + pedals */}
       {[0, 1].map((k) => {
         const p = pedalPos(alpha + k * Math.PI);

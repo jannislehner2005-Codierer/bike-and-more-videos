@@ -85,7 +85,7 @@ export const sprocketShape = (
 
 export const pitchRadius = (teeth: number) => PITCH / (2 * Math.sin(Math.PI / teeth));
 
-const extrude = (shape: THREE.Shape, depth: number, bevel = 0.02, curveSegments = 24) => {
+export const extrude = (shape: THREE.Shape, depth: number, bevel = 0.02, curveSegments = 24) => {
   const g = new THREE.ExtrudeGeometry(shape, {
     depth,
     bevelEnabled: bevel > 0,

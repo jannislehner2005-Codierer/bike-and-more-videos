@@ -8,17 +8,32 @@ Nie ein Thema wiederholen. Neue Videos unten eintragen: `Datum | Slot | Slug | T
 | 2026-12-16 | 12:00 | freilauf | Freilauf-Klicken (Sperrklinken, Zahnring) | „Dieses Klicken, wenn du aufhörst zu treten?“ |
 | 2026-12-16 | 15:00 | kettenwachs | Wachs auf geölte Kette? Entfetten + Heißwachs | „Kann ich einfach Wachs auf meine geölte Kette machen?“ |
 | 2026-12-16 | 19:00 | sattelhoehe | Sattelhöhe / Kniewinkel / Fersen-Check (Bike-Fitting) | „Knieschmerzen nach der Ausfahrt?“ |
+| 2026-12-17 | 13:07 | – | Reifendruck & Kälte (0,2 bar pro 10 °C) ¹ | „Warum ist dein Reifen morgens platter?“ |
+| 2026-12-17 | 21:40 | – | Scheibenbremse quietscht (Stick-Slip, Einbremsen) ¹ | „Deine Scheibenbremse quietscht, seit es nass ist?“ |
+| 2026-12-17 | 22:15 | – | E-Bike-Reichweite im Winter (zäher Elektrolyt) ¹ | „Warum schafft dein E-Bike im Winter weniger Kilometer?“ |
+| 2026-12-18 | 11:50 | – | Kettenverschleiß / Kettenlängung ¹ | „Deine Kette dehnt sich?“ |
+| 2026-12-19 | 11:06 | – | Streusalz & galvanische Korrosion ¹ | „Streusalz macht dein Fahrrad zur Batterie“ |
+| 2026-12-19 | 20:30 | – | Kette richtig ölen (1 Tropfen pro Rolle) ¹ | „Mehr Öl = mehr Schutz?“ |
+| 2026-12-20 | 15:10 | – | E-Bike-Akku lagern (30–60 %) ¹ | „Akku voll geladen in den Keller?“ |
+| 2026-12-21 | 09:10 | – | Freilaufkörper-Standards / 10er-Ritzel ¹ | „Warum passt kein 10er-Ritzel?“ |
+| 2026-12-21 | 14:07 | – | Tubeless / Schlangenbiss ¹ | „Tubeless gegen Schlangenbiss“ |
+| 2026-12-21 | 18:03 | – | E-Bike-Akku Ladezyklen ¹ | „Wie lange hält ein E-Bike-Akku?“ |
+| 2026-12-22 | 14:06 | – | Wattstunden vs. Amperestunden ¹ | „Mehr Ah – und trotzdem der kleinere Akku?“ |
+| 2026-12-23 | 14:06 | – | Drehmoment / Schraubenvorspannung ¹ | „Wie viel Drehmoment hält die Schraube?“ |
+| 2026-12-24 | 14:05 | – | Hydraulische Bremse, Pascal, DOT/Mineralöl ¹ | „Warum stoppt dich ein einziger Finger?“ |
+| 2026-12-24 | 18:06 | – | Schlauch verliert Luft (Butyl/Latex) ¹ | „Reifen weich, aber kein Loch?“ |
+| 2026-12-27 | 12:00 | schaltauge | Verbogenes Schaltauge (Sollbiegestelle, Röllchen-Test, Richtlehre) | „Deine Schaltung rattert, egal wie du drehst?“ |
+| 2026-12-27 | 15:00 | zoll32 | 32-Zoll-Laufräder: Aufprallwinkel, Trägheit, Rahmengröße | „Sind 32 Zoll das neue 29?“ |
+| 2026-12-27 | 19:00 | auflageflaeche | Auflagefläche & Grip, Durchschlag, −10 % im Winter | „Fährst du im Winter mit zu viel Druck?“ |
+
+¹ nicht aus diesem Repo, am 2026-12-26 aus den Metricool-Analytics nachgetragen (Zeit = Veröffentlichung).
 
 ## Ideen-Backlog (nach Trend-Recherche priorisieren, nicht blind abarbeiten)
-- Reifendruck im Winter / breite Reifen, weniger Druck = schneller?
-- Tubeless: Dichtmilch, wie sie Löcher schließt
-- E-Bike-Akku im Winter lagern und laden (uVida/Service-Bezug)
-- Scheibenbremse quietscht: Ursachen (Öl, Glasur, Ausrichtung)
-- Schaltung springt: Zugspannung / Schaltauge verbogen
-- Kettenverschleiß messen (Kettenlehre, 0,5 / 0,75 %)
 - Rollentrainer: Smarttrainer vs. Direct-Drive
 - Cleat-Position und Knieschmerz (Fitting)
 - Lenkerbreite / Reach (Fitting)
 - Nabendynamo vs. Akkulicht, StVZO
-- Hydraulische Bremse entlüften – wann nötig?
 - Laufradspeichen: Spannung und Achter
+- Kettenschräglauf (groß-groß) und Kettenlinie
+- UDH-Schaltauge / Direct-Mount-Schaltwerk (Fortsetzung zu „schaltauge“)
+- Mittelmotor: Drehmomentsensor – woher weiß der Motor, wie stark du trittst?

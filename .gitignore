@@ -5,3 +5,6 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+# reproducible audio (~13 MB per video): vo_* from public/vo/*.mp3 (loudnorm), music_* from scripts/music.py + seed
+public/audio/vo_*.wav
+public/audio/music_*.wav

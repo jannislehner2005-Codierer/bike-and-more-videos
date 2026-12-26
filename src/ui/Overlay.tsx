@@ -142,9 +142,9 @@ export const Chip: React.FC<{ spec: ChipSpec }> = ({ spec }) => {
   const { fps, width, height } = useVideoConfig();
   const f0 = spec.from * fps;
   const f1 = spec.to * fps;
-  if (frame < f0 - 1 || frame > f1 + 6) return null;
+  if (frame < f0 - 1 || frame >= f1) return null; // gone before the next cut
   const inT = interpolate(frame, [f0, f0 + 7], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
-  const outT = interpolate(frame, [f1, f1 + 6], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const outT = interpolate(frame, [f1 - 5, f1], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const o = Math.min(inT, outT);
   const title = spec.variant === "title";
   let cx = (spec.x ?? 0.5) * width;

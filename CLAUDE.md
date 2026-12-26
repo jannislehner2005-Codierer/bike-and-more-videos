@@ -15,12 +15,12 @@ ergänze am Ende neue Erkenntnisse.
 1. **Setup**: `npm ci` und `pip install -q scipy` (numpy ist da). Chromium: `/opt/pw-browsers/chromium`.
 2. **Themen** (3 Stück): WebSearch nach aktuellen Rad-Trends (Saison, News, TikTok/Reddit-Fragen, neue Produkte,
    Werkstatt-Klassiker mit Saisonbezug). Mix aus Technik (Mechanik erklären) und Service/Fitting/E-Bike.
-   Nie ein Thema aus `content/topics.md` wiederholen; dort eintragen. Optional Metricool-Analytics der letzten
-   Videos ansehen (welche Themen/Hooks liefen) und daraus lernen.
+   Nie ein Thema aus `content/topics.md` wiederholen; dort eintragen. **Pflicht vor dem Skript:** Metricool-Analytics
+   (TKPO02/05/07/08) lesen – der Kanal enthält auch Videos, die nicht in topics.md stehen.
 3. **Skript** je Video: 95–130 Wörter (≈ 38–48 s). Struktur: Hook-Frage (≤ 2 s) → Problem → Mechanik/Ursache
    sichtbar machen → Lösung/Tipp mit konkreter Zahl → kurzer Service-Bezug → „Folge für mehr Bike-Technik.“
    Zahlen ausschreiben, wenn der Sprecher sie sonst falsch liest („hundertfünfundvierzig“).
-4. **Stimme** (ElevenLabs, nur 1 Take, `generations_count` default): `creative_generate_speech`,
+4. **Stimme** (ElevenLabs, nur 1 Take → `generations_count: 1` explizit, Standard ist 2): `creative_generate_speech`,
    voice_id `h3fJkmTyJWLly2vQcTOA` (Arne), model_id `eleven_v4`. Datei von elevenlabsusercontent.com laden →
    `public/vo/<slug>.mp3`, dann `ffmpeg -i public/vo/<slug>.mp3 -af "loudnorm=I=-16:TP=-1.5:LRA=11" -ar 48000 public/audio/vo_<slug>.wav`.
 5. **Wort-Timings**: `creative_transcribe_audio` (model `eleven_scribe_v1`, gleicher flow, connect_from = Sprach-Node)
@@ -32,7 +32,7 @@ ergänze am Ende neue Erkenntnisse.
    (1080×1920, 30 fps, Dauer = Ende der Stimme + ~1,5 s). Alle Timings aus den Wort-Timings ableiten (`wordAt`).
 8. **Prüfen vor dem Rendern**: `npx tsc --noEmit`, Standbilder `node scripts/stills.mjs <Comp> <outDir> 0.5 <frames>`
    an allen Schlüsselmomenten ansehen (Read-Tool) und korrigieren, bis jede Szene sauber kadriert ist.
-9. **Rendern** (immer so, sonst kaputte Frames):
+9. **Rendern** (Schritte 9+10 in einem, 4× schneller: `scripts/final.sh <Comp> <slug> <datum> <n> <frames>`; einzeln immer so, sonst kaputte Frames):
    `npx remotion render <Comp> out/<slug>.mp4 --gl=swangle --concurrency=1 --crf=17 --audio-bitrate=192k --browser-executable=/opt/pw-browsers/chromium`
    (~0,45 s/Frame). Danach `python3 scripts/find_glitches.py out/<slug>.mp4` → muss 0 Treffer melden.
 10. **Finalisieren**: `ffmpeg -i out/<slug>.mp4 -c:v copy -af "alimiter=limit=0.85:level=false" -c:a aac -b:a 192k -movflags +faststart out/<datum>_<n>_<slug>.mp4`.
@@ -57,6 +57,10 @@ ergänze am Ende neue Erkenntnisse.
 - Wiederverwendbar: `src/three/parts.tsx` (Kette `Chain` + `driveSync`, `Sprocket`, `Chainring`, `Cassette`,
   `Wheel`, `Tube`, `Limb`, `Ball`, Freilauf-Teile), `src/videos/sattel/rig.tsx` (komplettes Rennrad `Bike`,
   Fahrer `Rider` mit IK aus `rigMath.ts`, `KneeArc`, `MeasureLine`, `FloorShadow`).
+
+- Seit 2026-12-26: `src/three/kit.tsx` (Kamera-Tracks mit Schnitten, `anchor`, `ordered`, Pfeile, Winkelbogen, `Sfx`, `Voice`),
+  Schaltwerk/3D-Kette (`schaltauge/rig.tsx`), MTB/Person/Trail (`zoll32/rig.tsx`), verformbarer Reifen/Querschnitt/Pumpe/Schnee
+  (`auflageflaeche/rig.tsx`), Manometer (`src/ui/Dial.tsx`), Standbild-Übersicht `scripts/sheet.sh`.
 
 ## Technische Fallen (alle schon einmal passiert)
 - **Nie Geometrie pro Frame neu erzeugen** (Chrome läuft sonst nach ~500 Frames voll): `useMemo` nur mit

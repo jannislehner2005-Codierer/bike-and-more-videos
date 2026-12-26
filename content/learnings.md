@@ -15,7 +15,22 @@ Vor jeder Produktion lesen und anwenden. Nach jeder Produktion neue Punkte ergä
 - Ankerchips müssen dem 3D-Punkt folgen, aber innerhalb x∈[0.2,0.8], y∈[0.235,0.6] bleiben.
 - Bewegungsrichtung physikalisch korrekt (Kette/Ritzel per `driveSync`, Kurbel dreht vorwärts).
 
+- Untertitel-Zone frei halten: der erklärende Kontaktpunkt (Boden, Röllchen, Wurzel) gehört auf y ≤ 0,62 →
+  Kamera-Target ~10 % der Bildhöhe unter das Motiv legen. Ganze Räder/Personen brauchen deutlich mehr Abstand.
+- Farbcode: rot = falsch/Defekt, grün = richtig, türkis = Bauteil im Fokus (`mat("red"|"green"|"accent")`).
+- Schnitte (`key(..., true)`) am Satzanfang statt langer Fahrten durch leeren Raum: jeder Satz startet mit fertigem Bild.
+- Wenn eine Größe zur Verdeutlichung überhöht ist, das im Chip dazuschreiben.
+
 ## Technik
+- **Themen-Dubletten**: vor dem Skript IMMER die Metricool-Analytics lesen (`TKPO02, TKPO05, TKPO07, TKPO08`, letzte
+  6 Wochen). Auf dem Kanal laufen auch Videos, die nicht aus diesem Repo stammen – `topics.md` allein reicht nicht.
+- `generations_count` ist im Connector inzwischen standardmäßig **2** → für 1 Take explizit `1` übergeben.
+- `creative_get_flow_run_status` liefert die Wort-Timings (`words`) schon beim Sprach-Node mit: kein Scribe nötig.
+- `wordAt(words, w, n)` ist klein-/großschreibungsunabhängig: „Das“ #0 kann „das neue“ sein. Szenenstarts immer in
+  `ordered({...})` (kit.tsx) packen – wirft sofort, wenn die Reihenfolge nicht stimmt.
+- swangle ist einfädig: `scripts/final.sh <Comp> <slug> <datum> <n> <frames>` rendert 4 Viertel in 4 getrennten
+  Browsern (je 1 Tab, PCM-Ton, nahtlos verkettet) + Glitch-Check + Mastering + Kontaktbogen.
+- `scripts/sheet.sh <Comp> <spalten> <sek,sek,…>` = Standbild-Übersicht in ~30 s (3 Browser, ein Bundle).
 - Render nur mit `--concurrency=1 --gl=swangle`; danach `scripts/find_glitches.py` (muss 0 melden).
 - Speicherlecks vermeiden (siehe CLAUDE.md) – bei „Chrome ran out of memory“ sofort nach Geometrie suchen,
   die pro Frame neu entsteht.
@@ -26,3 +41,19 @@ Vor jeder Produktion lesen und anwenden. Nach jeder Produktion neue Punkte ergä
 ## Log
 - 2026-12-15: Erste 3 Videos (Freilauf toon, Wachs metal, Sattel metal mit Fahrer-Rig) fertig, alle 0 Glitches,
   −14 LUFS. Musik ab jetzt per Code statt ElevenLabs.
+- 2026-12-26 (für 27.12.): Schaltauge (metal), 32 Zoll (metal), Auflagefläche (toon).
+  - Besser als bisher: echtes Schaltwerk mit 3D-Kettenlauf durch beide Röllchen (`schaltauge/rig.tsx`), umkippendes Rad,
+    MTB mit variabler Laufrad- und Rahmengröße (`zoll32/rig.tsx`), Reifen, der sich am Boden wirklich verformt,
+    Blick von unten durch Glas, Reifen-Querschnitt (`auflageflaeche/rig.tsx`), Manometer-Overlay (`ui/Dial.tsx`),
+    eigene Soundeffekte per Code (`scripts/sfx.py`: rattle, thud, crash, hiss …).
+  - Fehler: zuerst drei Themen vertont (Akku/Kälte, Bremse quietscht, Reifendruck), die am 17.12. schon liefen – erst
+    danach die Analytics gelesen. Akku und Bremse verworfen (~670 Credits). Das Reifen-Audio wurde um den schon gezeigten
+    Kälte-Teil gekürzt und auf Auflagefläche/Grip gedreht.
+  - Analytics 16.–24.12. (Views): Bremse quietscht 9.270, Kettenverschleiß 8.701, 10er-Ritzel 5.595, Tubeless 3.186; alles
+    andere 160–470 (E-Bike-Akku-Themen 290–400). → Antrieb, Bremse, konkrete Defekte/Mythen bevorzugen, Akku sparsam.
+  - ElevenLabs: Reset 13.01.2027, bis dahin praktisch leer: **Rest 87 von 126.038** Credits. Ein Take kostet derzeit ~340 (50 %-Rabatt) → bis dahin ist kein
+    neues Video mit dieser Stimme möglich, außer es werden Credits nachgekauft.
+  - Nächstes Mal: Zahlen aus Fachmagazinen waren nur über Suchauszüge prüfbar (bike-magazin.de, bikeradar.com sind im
+    Netzwerk gesperrt) – nur belegte Zahlen ins Skript nehmen.
+  - `vo_*.wav`/`music_*.wav` werden nicht mehr eingecheckt (13 MB/Video). Neu erzeugen: loudnorm aus `public/vo/<slug>.mp3`;
+    Musik-Seeds: schaltauge 202612271 house 47 s, zoll32 202612272 lofi 47 s, auflageflaeche 202612273 ambient 39 s.
