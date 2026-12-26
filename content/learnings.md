@@ -26,3 +26,8 @@ Vor jeder Produktion lesen und anwenden. Nach jeder Produktion neue Punkte ergä
 ## Log
 - 2026-12-15: Erste 3 Videos (Freilauf toon, Wachs metal, Sattel metal mit Fahrer-Rig) fertig, alle 0 Glitches,
   −14 LUFS. Musik ab jetzt per Code statt ElevenLabs.
+- 2026-12-26: **0 Videos produziert/eingeplant – ElevenLabs-Budget leer.** 125.951 von 126.038 Credits verbraucht (87 übrig),
+  Reset 13.01.2027 14:09 (Europe/Berlin). Kostenabfrage (`estimate_only`): ein halbes Skript (~375 Zeichen) = ~189 Credits,
+  ein ganzes also grob 350. Bis zum Reset oder Aufladen ist mit Arne kein Video möglich. Für den 27.12. ist nichts eingeplant.
+- 2026-12-26: `creative_generate_speech` hat inzwischen Default `generations_count` = 2 → für „genau 1 Take“ ausdrücklich
+  `generations_count: 1` setzen, sonst kostet jede Stimme doppelt.
