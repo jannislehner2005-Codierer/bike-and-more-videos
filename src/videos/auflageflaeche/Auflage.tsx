@@ -94,8 +94,8 @@ const track = camTrack([
   key(T.service - 0.03, [42, 8, 0], 570, 18, 8),
   key(T.service, [8, 26, 0], 640, 26, 7, 32, true),
   key(T.end - 0.03, [8, 26, 0], 590, 6, 5),
-  key(T.end, [8, 22, 0], 660, 36, 9, 32, true),
-  key(END, [8, 22, 0], 620, 16, 7),
+  key(T.end, [8, 37, 0], 700, 36, 9, 32, true),
+  key(END, [8, 37, 0], 670, 16, 7),
 ]);
 const camAt = (t: number) => {
   const c = track(t);
@@ -122,7 +122,7 @@ const CHIPS: ChipSpec[] = [
   { text: "Druck nach Gewicht", from: T.service + 0.05, to: T.end - 0.08, y: 0.14 },
   { text: "hinten\nmehr", from: W("Gewicht") - 0.2, to: T.end - 0.08, px: A(() => [BIKE.rear[0], G + 10, 0], -40, -330) },
   { text: "vorne\nweniger", from: W("Gewicht") + 0.05, to: T.end - 0.08, px: A(() => [BIKE.front[0], G + 10, 0], 60, -330) },
-  { text: "Folge für mehr\nBike-Technik", from: T.end, to: END, y: 0.17, variant: "title" },
+  { text: "Folge für mehr\nBike-Technik", from: T.end, to: END, y: 0.145, variant: "title" },
 ];
 
 // ------------------------------------------------------------------ scenes
