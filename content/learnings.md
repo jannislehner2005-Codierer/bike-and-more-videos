@@ -64,3 +64,6 @@ Vor jeder Produktion lesen und anwenden. Nach jeder Produktion neue Punkte ergä
     Netzwerk gesperrt) – nur belegte Zahlen ins Skript nehmen.
   - `vo_*.wav`/`music_*.wav` werden nicht mehr eingecheckt (13 MB/Video). Neu erzeugen: loudnorm aus `public/vo/<slug>.mp3`;
     Musik-Seeds: schaltauge 202612271 house 47 s, zoll32 202612272 lofi 47 s, auflageflaeche 202612273 ambient 39 s.
+  - Speichen-Flackern (Strobing): `find_glitches.py` schlug an, weil das Rad pro Frame ~1 Speichenteilung weiterdrehte.
+    Regel: Drehung pro Frame < 1/2 Speichenteilung (24 Speichen ≈ < 3,9 rad/s), Kette ~12 cm/s. Danach 0 Treffer.
+  - Ergebnis: alle 3 mit 0 Glitches, −13,8 bis −14,2 LUFS, TP ≤ −1,1 dBTP; eingeplant 27.12. 12/15/19 Uhr (PENDING).
