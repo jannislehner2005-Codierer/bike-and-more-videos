@@ -67,3 +67,8 @@ Vor jeder Produktion lesen und anwenden. Nach jeder Produktion neue Punkte ergä
   - Speichen-Flackern (Strobing): `find_glitches.py` schlug an, weil das Rad pro Frame ~1 Speichenteilung weiterdrehte.
     Regel: Drehung pro Frame < 1/2 Speichenteilung (24 Speichen ≈ < 3,9 rad/s), Kette ~12 cm/s. Danach 0 Treffer.
   - Ergebnis: alle 3 mit 0 Glitches, −13,8 bis −14,2 LUFS, TP ≤ −1,1 dBTP; eingeplant 27.12. 12/15/19 Uhr (PENDING).
+- 2026-12-27 (für 28.12.): **0 Videos produziert/eingeplant – ElevenLabs-Budget weiter leer** (125.951 von 126.038 verbraucht,
+  87 übrig, ein Take ~340; Reset 13.01.2027). Bis zum Reset oder Nachkauf scheitert jeder Lauf daran → zuerst
+  `account_get_usage` prüfen und bei < 340 Credits sofort abbrechen, ohne Setup und Themenrecherche.
+  - Am 28.12. um 15:00 ist bereits ein Bike-Video eingeplant, das nicht aus diesem Repo stammt (Kassette/Bandbreite).
+    Vor dem Einplanen auch einzelne belegte Slots beachten; 12:00 und 19:00 sind frei.

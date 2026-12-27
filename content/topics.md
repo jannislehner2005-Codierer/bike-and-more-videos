@@ -25,8 +25,10 @@ Nie ein Thema wiederholen. Neue Videos unten eintragen: `Datum | Slot | Slug | T
 | 2026-12-27 | 12:00 | schaltauge | Verbogenes Schaltauge (Sollbiegestelle, Röllchen-Test, Richtlehre) | „Deine Schaltung rattert, egal wie du drehst?“ |
 | 2026-12-27 | 15:00 | zoll32 | 32-Zoll-Laufräder: Aufprallwinkel, Trägheit, Rahmengröße | „Sind 32 Zoll das neue 29?“ |
 | 2026-12-27 | 19:00 | auflageflaeche | Auflagefläche & Grip, Durchschlag, −10 % im Winter | „Fährst du im Winter mit zu viel Druck?“ |
+| 2026-12-28 | 15:00 | – | Größere Kassette: Bandbreite vs. Gangsprünge ² | „Mehr Zähne, leichter bergauf. Wo ist der Haken?“ |
 
 ¹ nicht aus diesem Repo, am 2026-12-26 aus den Metricool-Analytics nachgetragen (Zeit = Veröffentlichung).
+² nicht aus diesem Repo, am 2026-12-27 im Metricool-Planer gefunden (Zeit = geplant).
 
 ## Ideen-Backlog (nach Trend-Recherche priorisieren, nicht blind abarbeiten)
 - Rollentrainer: Smarttrainer vs. Direct-Drive
