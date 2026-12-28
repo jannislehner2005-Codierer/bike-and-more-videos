@@ -72,3 +72,7 @@ Vor jeder Produktion lesen und anwenden. Nach jeder Produktion neue Punkte ergä
   `account_get_usage` prüfen und bei < 340 Credits sofort abbrechen, ohne Setup und Themenrecherche.
   - Am 28.12. um 15:00 ist bereits ein Bike-Video eingeplant, das nicht aus diesem Repo stammt (Kassette/Bandbreite).
     Vor dem Einplanen auch einzelne belegte Slots beachten; 12:00 und 19:00 sind frei.
+- 2026-12-28 (für 29.12.): **0 Videos produziert/eingeplant – ElevenLabs-Budget weiter leer** (87 Credits übrig, ein Take ~340;
+  Reset 13.01.2027). Setup und Recherche übersprungen.
+  - Kanal-Check: keine aktiven Cybersecurity-Posts. Für den 28.–30.12. sind 5 Bike-Videos aus einer anderen Quelle eingeplant
+    (28.12. und 29.12. je 15/19 Uhr, 30.12. 15 Uhr); die 4 neuen Themen stehen jetzt in `topics.md`. Am 29.12. ist nur 12:00 frei.

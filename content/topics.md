@@ -26,9 +26,13 @@ Nie ein Thema wiederholen. Neue Videos unten eintragen: `Datum | Slot | Slug | T
 | 2026-12-27 | 15:00 | zoll32 | 32-Zoll-Laufräder: Aufprallwinkel, Trägheit, Rahmengröße | „Sind 32 Zoll das neue 29?“ |
 | 2026-12-27 | 19:00 | auflageflaeche | Auflagefläche & Grip, Durchschlag, −10 % im Winter | „Fährst du im Winter mit zu viel Druck?“ |
 | 2026-12-28 | 15:00 | – | Größere Kassette: Bandbreite vs. Gangsprünge ² | „Mehr Zähne, leichter bergauf. Wo ist der Haken?“ |
+| 2026-12-28 | 19:00 | – | Helm nach Sturz ersetzen (EPS-Schaum) ² | „Helm nach dem Sturz noch okay?“ |
+| 2026-12-29 | 15:00 | – | Rollentrainer: Wärme & Ventilator (200 W → ~600 W Wärme) ² | „Warum tropft auf der Rolle der Schweiß?“ |
+| 2026-12-29 | 19:00 | – | Vorderbremse: Gewichtsverlagerung, Überschlag ² | „Ist die Vorderbremse wirklich so gefährlich?“ |
+| 2026-12-30 | 15:00 | – | Freilauf greift bei Frost nicht (Sperrklinken, Fett) ² | „Du trittst, aber das Rad zieht nicht?“ |
 
 ¹ nicht aus diesem Repo, am 2026-12-26 aus den Metricool-Analytics nachgetragen (Zeit = Veröffentlichung).
-² nicht aus diesem Repo, am 2026-12-27 im Metricool-Planer gefunden (Zeit = geplant).
+² nicht aus diesem Repo, am 2026-12-27/28 im Metricool-Planer gefunden (Zeit = geplant).
 
 ## Ideen-Backlog (nach Trend-Recherche priorisieren, nicht blind abarbeiten)
 - Rollentrainer: Smarttrainer vs. Direct-Drive
