@@ -30,9 +30,13 @@ Nie ein Thema wiederholen. Neue Videos unten eintragen: `Datum | Slot | Slug | T
 | 2026-12-29 | 15:00 | – | Rollentrainer: Wärme & Ventilator (200 W → ~600 W Wärme) ² | „Warum tropft auf der Rolle der Schweiß?“ |
 | 2026-12-29 | 19:00 | – | Vorderbremse: Gewichtsverlagerung, Überschlag ² | „Ist die Vorderbremse wirklich so gefährlich?“ |
 | 2026-12-30 | 15:00 | – | Freilauf greift bei Frost nicht (Sperrklinken, Fett) ² | „Du trittst, aber das Rad zieht nicht?“ |
+| 2026-12-30 | 19:00 | – | Lumen vs. Lux, Prüfzeichen (Wellenlinie, K, Nummer) ² | „Mehr Lumen, aber die Straße bleibt dunkel?“ |
+| 2026-12-31 | 15:00 | – | Kinderrad: richtige Größe, Schrittlänge, Sitztest ² | „Kinderrad eine Nummer größer kaufen?“ |
+| 2026-12-31 | 19:00 | – | Neue Kette springt auf verschlissenen Ritzeln ² | „Neue Kette drauf und beim Reintreten springt sie?“ |
+| 2027-01-01 | 15:00 | – | Bremsbelag-Verschleiß (mind. 1 mm Reibmaterial) ² | „Wie dünn darf dein Bremsbelag werden?“ |
 
 ¹ nicht aus diesem Repo, am 2026-12-26 aus den Metricool-Analytics nachgetragen (Zeit = Veröffentlichung).
-² nicht aus diesem Repo, am 2026-12-27/28 im Metricool-Planer gefunden (Zeit = geplant).
+² nicht aus diesem Repo, am 2026-12-27 bis 29 im Metricool-Planer gefunden (Zeit = geplant).
 
 ## Ideen-Backlog (nach Trend-Recherche priorisieren, nicht blind abarbeiten)
 - Rollentrainer: Smarttrainer vs. Direct-Drive
