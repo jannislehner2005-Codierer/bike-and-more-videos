@@ -34,9 +34,10 @@ Nie ein Thema wiederholen. Neue Videos unten eintragen: `Datum | Slot | Slug | T
 | 2026-12-31 | 15:00 | – | Kinderrad: richtige Größe, Schrittlänge, Sitztest ² | „Kinderrad eine Nummer größer kaufen?“ |
 | 2026-12-31 | 19:00 | – | Neue Kette springt auf verschlissenen Ritzeln ² | „Neue Kette drauf und beim Reintreten springt sie?“ |
 | 2027-01-01 | 15:00 | – | Bremsbelag-Verschleiß (mind. 1 mm Reibmaterial) ² | „Wie dünn darf dein Bremsbelag werden?“ |
+| 2027-01-02 | 19:00 | – | Carbonlenker klemmen: Drehmomentwert statt Handgefühl ² | „Ziehst du deinen Carbonlenker nach Gefühl fest?“ |
 
 ¹ nicht aus diesem Repo, am 2026-12-26 aus den Metricool-Analytics nachgetragen (Zeit = Veröffentlichung).
-² nicht aus diesem Repo, am 2026-12-27 bis 29 im Metricool-Planer gefunden (Zeit = geplant).
+² nicht aus diesem Repo, am 2026-12-27 bis 30 im Metricool-Planer gefunden (Zeit = geplant).
 
 ## Ideen-Backlog (nach Trend-Recherche priorisieren, nicht blind abarbeiten)
 - Rollentrainer: Smarttrainer vs. Direct-Drive
