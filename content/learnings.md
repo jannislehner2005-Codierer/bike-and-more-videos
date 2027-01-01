@@ -84,3 +84,7 @@ Vor jeder Produktion lesen und anwenden. Nach jeder Produktion neue Punkte ergä
   Reset 13.01.2027). Setup und Recherche übersprungen.
   - Kanal-Check: keine aktiven Cybersecurity-Posts. Aus der anderen Quelle sind eingeplant: 30.12. und 31.12. je 15/19 Uhr,
     01.01. 15 Uhr, 02.01. 19 Uhr; 1 neues Thema in `topics.md` nachgetragen. Am 31.12. ist nur 12:00 frei.
+- 2027-01-01 (für 02.01.): **0 Videos produziert/eingeplant – ElevenLabs-Budget weiter leer** (87 Credits übrig, ein Take ~340;
+  Reset 13.01.2027). Setup und Recherche übersprungen.
+  - Kanal-Check: keine aktiven Cybersecurity-Posts. Aus der anderen Quelle sind eingeplant: 01.01. und 02.01. je 15/19 Uhr,
+    03.01. 15 Uhr; 3 neue Themen in `topics.md` nachgetragen. Am 02.01. ist nur 12:00 frei.
